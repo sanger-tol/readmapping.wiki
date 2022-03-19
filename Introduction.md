@@ -1,5 +1,3 @@
-# Introduction
-
 **sanger-core/readmapping** is a bioinformatics best-practice analysis pipeline written in Nextflow DSL2 for mapping reads generated using Illumina, HiC, PacBio and Nanopore te
 chnologies against a genome assembly. This pipeline is part of the Tree of Life production suite..
 
