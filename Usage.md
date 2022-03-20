@@ -79,7 +79,7 @@ First, go to the [sanger-tol/readmapping releases page](https://github.com/sange
 This version number will be logged in reports when you run the pipeline, so that you'll know what you used when you look back in the future.
 
 ## Core Nextflow arguments
-> NB: These options are part of Nextflow and use a single hyphen (pipeline parameters use a double-hyphen).
+> **NB:** These options are part of Nextflow and use a _single_ hyphen (pipeline parameters use a double-hyphen).
 
 ### `-profile`
 Use this parameter to choose a configuration profile. Profiles can give configuration presets for different compute environments.
