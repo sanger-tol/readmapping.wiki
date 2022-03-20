@@ -1,3 +1,5 @@
+[Home](https://github.com/sanger-tol/readmapping/wiki)
+
 [Introduction](https://github.com/sanger-tol/readmapping/wiki/Introduction)
 
 [Results](https://github.com/sanger-tol/readmapping/wiki/Results)
