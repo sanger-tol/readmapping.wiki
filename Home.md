@@ -1,1 +1,1 @@
-This wiki details the [usage](), [parameters]() and the [results](https://github.com/sanger-tol/readmapping/wiki/Results) for the [sanger-tol/readmapping] pipeline. Post an issue if you have any questions or suggestions.
+This wiki details the [usage](https://github.com/sanger-tol/readmapping/wiki/Usage), [parameters]() and the [results](https://github.com/sanger-tol/readmapping/wiki/Results) for the [sanger-tol/readmapping] pipeline. Post an issue if you have any questions or suggestions.
