@@ -5,7 +5,7 @@ You will need to create a samplesheet with information about the samples you wou
 --input '[path to samplesheet file]'
 ```
 
-## Multiple runs of the same sample
+### Multiple runs of the same sample
 The `sample` identifiers have to be the same when you have re-sequenced the same sample more than once e.g. to increase sequencing depth. The pipeline will analyse each library individually and then merge them by datatype before performing downstream analysis. Below is an example for the same sample sequenced across 3 lanes of HiC:
 
 ```
@@ -15,7 +15,7 @@ sample1,hic,hic2.cram,lib2
 sample1,hic,hic3.cram,lib3
 ```
 
-## Full samplesheet
+### Full samplesheet
 The samplesheet can have as many columns as you desire, however, there is a strict requirement for the first 4 columns to match those defined in the table below.
 
 A final samplesheet file consisting of both HiC and PacBio data may look something like the one below. 
