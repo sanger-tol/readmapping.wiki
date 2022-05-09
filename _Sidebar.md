@@ -1,6 +1,5 @@
 [Home](https://github.com/sanger-tol/readmapping/wiki)
 
-[Introduction](https://github.com/sanger-tol/readmapping/wiki/Introduction)
 <!--- - [Pipeline Summary](https://github.com/sanger-tol/readmapping/wiki/Introduction#pipeline-summary) --->
 <!--- - [Quick Start](https://github.com/sanger-tol/readmapping/wiki/Introduction#quick-start) --->
 <!--- - [Documentation](https://github.com/sanger-tol/readmapping/wiki/Introduction#documentation) --->
